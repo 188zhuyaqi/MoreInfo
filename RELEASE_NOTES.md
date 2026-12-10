@@ -1,4 +1,4 @@
-# MoreInfo 1.0.8
+# MoreInfo 1.0.9
 
-- 修复了在部分材质包和服务器环境下，快捷栏包含独立贴图物品（如时钟）时 HUD 装备栏与潜影盒预览出现贴图错乱的问题；统一将 HUD 绘制移至界面合批完成后执行，提升整体兼容性与稳定性。
-- Fixes HUD equipment and shulker preview texture corruption with certain resource packs when standalone-texture items (such as clocks) are in the hotbar, and unifies HUD rendering to run after UI batching finishes for improved compatibility and stability.
+- 新增 Minecraft 1.26.70.3 适配（HUD 装备栏/副手、长按详情、双击切副手与随盒色潜影盒预览均已通过真机测试）。
+- Adds compatibility for Minecraft 1.26.70.3 (device-tested for armor/offhand HUD, long-press details, double-tap offhand swap, and color-matched shulker previews).
