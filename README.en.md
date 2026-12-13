@@ -17,7 +17,7 @@ Select a shulker box to view its contents and item counts directly.
 - Shows your offhand item; double-tap the offhand slot to swap it with the currently selected hotbar item
 - If the selected hotbar slot is empty, double-tap the offhand slot to move the offhand item into that slot
 - Uses the game's item icons and preserves the enchantment glint
-- Displays durability bars for armor and offhand items and hides them by default at full durability
+- Displays durability bars for armor and offhand items (hidden by default at full durability) and customizable percentage-based animated low-durability warnings (yellow `!` / bobbing red `!!!`)
 - Long-press an armor or offhand slot to view the item's name and exact durability (current / maximum)
 - Displays FPS and battery temperature
 - Previews all 27 slots and item counts of a selected shulker box in the hotbar, inventory, and containers
@@ -75,7 +75,7 @@ Hover over a shulker box in the main inventory, its bottom hotbar, or a containe
 - Minecraft 1.26.70.3
 - Android ARM64
 
-MoreInfo **1.0.9** supports all eight Minecraft versions above and includes color-matched shulker previews, mouse-hover previews, and optional Debug logs.
+MoreInfo **1.0.10** supports all eight Minecraft versions above and includes color-matched shulker previews, mouse-hover previews, animated low-durability warnings, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 
