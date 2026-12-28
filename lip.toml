@@ -1,0 +1,22 @@
+format = 4
+id = "github.com/188zhuyaqi/MoreInfo"
+version = "1.0.11"
+
+[info]
+name = "MoreInfo"
+description = "Displays armor, offhand items, durability bars/values/warnings, Java-style status effects HUD, FPS, battery temperature, and 27-slot shulker & ender chest previews on Android LeviLauncher."
+tags = ["hud", "utility", "visual"]
+logo = "https://raw.githubusercontent.com/188zhuyaqi/MoreInfo/refs/heads/main/assets/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[variants."".deps]
+"github.com/LiteLDev/minecraft" = ">=1.26.44 <=1.26.70"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = [
+    "https://{{id}}/releases/download/v{{version}}/MoreInfo-{{version}}.mcmod",
+]

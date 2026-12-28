@@ -8,20 +8,21 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-MoreInfo is an in-game information display mod for LeviLauncher on Android. It shows four equipped armor slots and an offhand slot to the left of the hotbar, displays FPS and battery temperature to the right, and provides in-game settings that take effect immediately.
-Select a shulker box to view its contents and item counts directly.
+MoreInfo is an in-game information display mod for LeviLauncher on Android. It shows four equipped armor slots and an offhand slot to the left of the hotbar, displays FPS and battery temperature to the right, provides a Java-style status effects HUD, and offers in-game settings that take effect immediately.
+Select a shulker box or ender chest to view all 27 slots and item counts directly.
 
 ## Features
 
-- Shows your helmet, chestplate, leggings, and boots beside the hotbar
+- Shows your helmet, chestplate, leggings, and boots beside the hotbar, with optional offhand-aware shifting, reverse armor order, hiding empty slots, and compacting remaining slots
 - Shows your offhand item; double-tap the offhand slot to swap it with the currently selected hotbar item
 - If the selected hotbar slot is empty, double-tap the offhand slot to move the offhand item into that slot
 - Uses the game's item icons and preserves the enchantment glint
-- Displays durability bars for armor and offhand items (hidden by default at full durability) and customizable percentage-based animated low-durability warnings (yellow `!` / bobbing red `!!!`)
+- Displays durability bars (hidden by default at full durability), pixel/normal durability values (percentage or exact points), and customizable percentage-based animated low-durability warnings (yellow `!` / bobbing red `!!!`)
 - Long-press an armor or offhand slot to view the item's name and exact durability (current / maximum)
+- Displays a Java-style Status Effects HUD (Timer & ProgressBar modes, Vertical & Horizontal layouts, HUD scale, optional hiding of vanilla icons, LeviLauncher HUD Editor drag positioning, and bundled vanilla icon fallbacks)
 - Displays FPS and battery temperature
-- Previews all 27 slots and item counts of a selected shulker box in the hotbar, inventory, and containers
-- Matches preview panels to the shulker color and supports mouse-hover previews in inventories and containers
+- Previews all 27 slots and item counts of a selected shulker box or ender chest in the hotbar, inventory, and containers
+- Matches preview panels to the shulker color (with an obsidian-teal theme for ender chests) and supports mouse-hover previews in inventories and containers
 - Lets you adjust position, scale, and text size
 - Switches between vanilla and transparent slot frames
 - Switches the interface between Simplified Chinese and English; Simplified Chinese is the default
@@ -75,13 +76,13 @@ Hover over a shulker box in the main inventory, its bottom hotbar, or a containe
 - Minecraft 1.26.70.3
 - Android ARM64
 
-MoreInfo **1.0.10** supports all eight Minecraft versions above and includes color-matched shulker previews, mouse-hover previews, animated low-durability warnings, and optional Debug logs.
+MoreInfo **1.0.11** supports all eight Minecraft versions above and includes armor HUD layout options, durability values & animated low-durability warnings, Java-style Status Effects HUD, color-matched shulker & ender chest previews, mouse-hover previews, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 
 ## Installation
 
-1. Download the latest `.levipack` from [Releases](https://github.com/188zhuyaqi/MoreInfo/releases).
+1. Install from **Resource Hub → LeviMC** in LeviLauncher, or download the latest `.levipack` / `.mcmod` from [Releases](https://github.com/188zhuyaqi/MoreInfo/releases).
 2. Import the package with LeviLauncher and enable MoreInfo for the target instance.
 3. Fully close and restart the game.
 4. After entering a world, open **MoreInfo** from the mod menu to customize the display and interface language.
