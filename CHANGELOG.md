@@ -1,5 +1,18 @@
 # 更新记录 / Changelog
 
+## 1.0.13
+
+- 新增 Minecraft 1.26.71.1 适配（装备栏/副手 HUD、长按详情、双击切副手、药水效果 HUD、潜影盒与末影箱预览均已通过真机测试）。
+- 装备栏布局与自定义 HUD 增强：新增 4 套全分辨率自适应内置预设（快捷栏左侧 / 快捷栏两侧纵向 / 饥饿条上方横向 / 屏幕右侧纵向）、5 槽独立自定义 HUD 编辑器（支持横/纵向排布与无闪烁拖拽引导）、预设槽位间距（0–12px）与“无槽框（仅显示图标）”样式；移除冗余偏移滑块并标注置灰仅预设生效项。
+- 药水效果 HUD 拖拽引导：在 HUD 编辑器拖动或调整设置时显示清晰引导卡片。
+- 潜影盒与末影箱预览增强：新增“空盒时不显示预览”、“仅显示非空槽位”、“合并同类物品”（开启后切换为圆角暗靛紫 Tooltip 内嵌着色格子风格及底部摘要）与“键鼠修饰键触发（关闭 / Shift / Ctrl / Alt）”。
+- 全面更新中英文公开说明与 19 张新版实机预览截图。
+- Adds Minecraft 1.26.71.1 support (device-tested across armor/offhand HUD, long-press details, double-tap offhand swap, status effects HUD, and shulker/ender chest previews).
+- Equipment HUD presets & 5-slot Custom HUD Editor: adds 4 responsive built-in presets (Hotbar Left, Split Sides Vertical, Above Hunger Bar, Right Edge Vertical), independent 5-slot HUD Editor dragging with horizontal/vertical label binding and a flicker-free drag guide, preset slot spacing (0–12px), and No-Frame (icons only) style; removes redundant X/Y offset sliders and marks/disables preset-only toggles in Custom mode.
+- Status Effects HUD drag guide: displays a positioning guide card while dragging or adjusting Status Effects HUD settings.
+- Shulker Box & Ender Chest preview enhancements: adds Hide preview for empty boxes, Show only non-empty slots, Combine identical items (with rounded Minecraft tooltip style and nested color-matched tray + summary footer), and Keyboard modifier trigger (Off / Shift / Ctrl / Alt).
+- Refreshes the bilingual public README with 19 new in-game screenshots.
+
 ## 1.0.12
 
 - 修复通过 LeviLauncher 新版商店（Resource Hub → LeviMC）安装 `.mcmod` 时因 `manifest.json` 的 `name` 字段含空格导致 `ERR_PACKAGE_INSTALL_FAILED` 失败的问题，并将 `name` 规范为 `MoreInfo`。

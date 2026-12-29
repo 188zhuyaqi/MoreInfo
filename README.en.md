@@ -4,65 +4,90 @@
 
 <h1 align="center">MoreInfo</h1>
 
-<p align="center">Keep essential equipment and device status beside the hotbar—no need to repeatedly open your inventory.</p>
+<p align="center">Keep equipment, status effects, shulker & ender chest contents, and device stats right on your HUD—no need to repeatedly open your inventory.</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-MoreInfo is an in-game information display mod for LeviLauncher on Android. It shows four equipped armor slots and an offhand slot to the left of the hotbar, displays FPS and battery temperature to the right, provides a Java-style status effects HUD, and offers in-game settings that take effect immediately.
-Select a shulker box or ender chest to view all 27 slots and item counts directly.
+MoreInfo is an in-game information display mod for LeviLauncher on Android. It provides 4 responsive equipment HUD presets plus a 5-slot independent custom HUD editor, accurate durability bars, pixel/normal durability values, animated low-durability warnings, a Java-style status effects HUD, FPS & battery temperature readouts, and color-matched shulker box & ender chest previews (with full 27-slot grid, non-empty compact mode, stack merging, empty-box hiding, and keyboard modifier triggers).
 
 ## Features
 
-- Shows your helmet, chestplate, leggings, and boots beside the hotbar, with optional offhand-aware shifting, reverse armor order, hiding empty slots, and compacting remaining slots
-- Shows your offhand item; double-tap the offhand slot to swap it with the currently selected hotbar item
-- If the selected hotbar slot is empty, double-tap the offhand slot to move the offhand item into that slot
-- Uses the game's item icons and preserves the enchantment glint
-- Displays durability bars (hidden by default at full durability), pixel/normal durability values (percentage or exact points), and customizable percentage-based animated low-durability warnings (yellow `!` / bobbing red `!!!`)
-- Long-press an armor or offhand slot to view the item's name and exact durability (current / maximum)
-- Displays a Java-style Status Effects HUD (Timer & ProgressBar modes, Vertical & Horizontal layouts, HUD scale, optional hiding of vanilla icons, LeviLauncher HUD Editor drag positioning, and bundled vanilla icon fallbacks)
-- Displays FPS and battery temperature
-- Previews all 27 slots and item counts of a selected shulker box or ender chest in the hotbar, inventory, and containers
-- Matches preview panels to the shulker color (with an obsidian-teal theme for ender chests) and supports mouse-hover previews in inventories and containers
-- Lets you adjust position, scale, and text size
-- Switches between vanilla and transparent slot frames
-- Switches the interface between Simplified Chinese and English; Simplified Chinese is the default
-- Saves settings immediately without requiring a game restart
+- **4 Responsive Equipment Presets & 5-Slot Custom HUD Editor**: Built-in presets for Hotbar Left, Split Sides (vertical), Above Hunger Bar (horizontal), and Right Edge (vertical), plus Custom mode to drag Helmet, Chestplate, Leggings, Boots, and Offhand independently in LeviLauncher's HUD Editor
+- **Flexible Frame & Layout Controls**: Switch between Vanilla, Transparent, and No-Frame (icons only) styles; customize preset slot spacing, offhand-aware shifting, reverse armor order, hide empty armor slots, and compact remaining slots
+- **Double-Tap Offhand Swapping**: Shows your offhand item; double-tap the offhand slot to swap it with the selected hotbar item, or unequip it into an empty selected hotbar slot
+- **Native Item Icons & Durability Indicators**: Uses Minecraft's native item renderer with enchantment glint; displays continuous vanilla-ratio durability bars (hidden at full durability by default), pixel/normal durability values (percentage or exact points), and customizable animated low-durability warnings (yellow `!` / bobbing red `!!!`)
+- **Long-Press Equipment Details**: Long-press any armor or offhand slot to inspect its item name, exact durability (current / max), and damage taken
+- **Java-Style Status Effects HUD**: Enabled by default with Timer and Progress Bar modes, Vertical and Horizontal layouts, HUD scaling, optional hiding of vanilla top-right icons, LeviLauncher HUD Editor drag positioning (with drag guide), and bundled vanilla icon fallbacks
+- **Shulker Box & Ender Chest Previews**: Previews contents and counts in the hotbar, inventory, and containers, with hide-empty-box, show-non-empty-only, combine-identical-items (rounded dark-purple tooltip with nested colored tray), mouse-hover previews, and keyboard modifier triggers (`Shift` / `Ctrl` / `Alt`)
+- **FPS & Battery Temperature**: Displays live FPS and battery temperature beside the hotbar with customizable size and position
+- **Instant Bilingual UI**: Switch between Simplified Chinese and English anytime; settings apply and save immediately without restarting
 
 Offhand swaps happen only after a double-tap on the offhand slot and use the game's native network inventory request path. Items that vanilla Minecraft does not allow in the offhand are rejected. Long presses, drags, and multi-touch gestures never trigger a swap.
 
 Equip, replacement, empty-hand unequip, and continuous world/server transitions have been tested on supported versions. A server may still enforce its own inventory rules; MoreInfo never automatically retries a rejected or timed-out request.
 
-## Shulker Box Previews
+## Shulker Box & Ender Chest Previews
 
-- Preview all 27 slots and item counts in the hotbar, inventory, and containers, with size and position controls.
-- Control hotbar and inventory/container previews separately. Enabled previews replace the corresponding vanilla text descriptions.
-- Optional **Tap outside to close preview** (off by default): the first outside tap closes only the inventory/container preview and keeps the item selected; the next tap works normally.
-- **Hotbar preview duration** uses seconds; the default `0` keeps it visible. Only selected hotbar previews are timed; inventory and container previews are unaffected.
-- Supports colored shulker names using `§` formatting codes.
-- Empty shulker boxes show an empty grid.
-- Preview panels match undyed and all 16 dyed shulker colors, including renamed boxes, while preserving original item colors.
+- **Full 27-Slot & Compact Tooltip Styles**: Defaults to a full 27-slot color-matched panel (undyed, all 16 dyed colors, and obsidian-teal for Ender Chests). Enabling **Show only non-empty slots** or **Combine identical items** switches to a rounded Minecraft-style tooltip with a nested colored item tray and a footer summary (stack count or merged types & total items).
+- **Empty-Box Hide & Keyboard Modifier Trigger**: Optionally hide previews for empty boxes; keyboard & mouse players can require holding **Shift / Ctrl / Alt** to show previews (falling back to vanilla tooltips otherwise). Touch players can leave it Off.
+- **Per-Context Controls**: Toggle hotbar and inventory/container previews independently, with optional **Tap outside to close preview**, **Hotbar preview duration** (`0` = always visible), `§` colored names, and OTG mouse-hover previews.
+- **Ender Chest Sync**: Live in single-player; in multiplayer, automatically captures and updates all 27 slots once you open an Ender Chest in the current session.
 
 Previews use the data actually received by the client. Contents that a server does not send cannot be previewed.
 
-Hover over a shulker box in the main inventory, its bottom hotbar, or a container to preview it. Moving away hides the preview; the hotbar duration setting does not apply. OTG mouse-hover previews have passed player testing.
-
 ## Preview
 
-### Equipment and status information beside the hotbar
+### Overview (Split-Sides No-Frame HUD · Horizontal Status Effects · Merged Shulker Preview)
 
-![Armor slots, FPS, and battery temperature beside the hotbar](assets/screenshots/01-hud-overview.jpg)
+![Overview: split-sides no-frame armor HUD, horizontal status effects HUD, and merged shulker box preview](assets/screenshots/06-shulker-merge-and-hud.jpg)
 
-### Long-press equipment details and exact durability
+### Equipment Layout Presets & Styles
 
-![Equipment long-press tooltip](assets/screenshots/02-equipment-tooltip.jpg)
+| Hotbar Left (Exact Points) | Hotbar Left (Percentage) |
+| :---: | :---: |
+| ![Hotbar left with exact durability points and low-durability warning](assets/screenshots/01-hud-hotbar-left-points.jpg) | ![Hotbar left with percentage durability and vanilla frame](assets/screenshots/09-layout-hotbar-left-pct.jpg) |
 
-### Equipment bar settings
+| Above Hunger Bar (Vanilla Frame) | Above Hunger Bar (No Frame) |
+| :---: | :---: |
+| ![Above hunger bar preset with vanilla frame](assets/screenshots/10-layout-above-hunger-frame.jpg) | ![Above hunger bar preset without frame](assets/screenshots/12-layout-above-hunger-noframe.jpg) |
 
-![Equipment bar settings](assets/screenshots/03-armor-settings.jpg)
+| Split Sides Vertical (No Frame) | Right Edge Vertical (No Frame) |
+| :---: | :---: |
+| ![Split sides vertical layout](assets/screenshots/13-layout-split-sides.jpg) | ![Right edge vertical layout](assets/screenshots/11-layout-right-edge.jpg) |
 
-### Status information settings
+### Long-Press Equipment Details
 
-![FPS and battery temperature settings](assets/screenshots/04-status-settings.jpg)
+![Long-press tooltip showing exact durability and damage](assets/screenshots/02-equipment-tooltip.jpg)
+
+### Shulker Box & Ender Chest Previews
+
+| Shulker Non-Empty Compact (Rounded Tooltip) | Shulker Full 27-Slot (Color-Matched) |
+| :---: | :---: |
+| ![Compact non-empty shulker preview in rounded tooltip style](assets/screenshots/03-shulker-compact.jpg) | ![Full 27-slot yellow shulker box preview](assets/screenshots/07-shulker-full.jpg) |
+
+| Ender Chest Non-Empty Compact (Rounded Tooltip) | Ender Chest Full 27-Slot (Obsidian-Teal) |
+| :---: | :---: |
+| ![Compact non-empty ender chest preview](assets/screenshots/04-ender-chest-compact.jpg) | ![Full 27-slot ender chest preview](assets/screenshots/05-ender-chest-full.jpg) |
+
+| Inventory / Container Preview |
+| :---: |
+| ![Shulker box preview in inventory](assets/screenshots/08-shulker-inventory.jpg) |
+
+### Java-Style Status Effects HUD
+
+| Vertical · Timer Mode | Vertical · Progress Bar Mode |
+| :---: | :---: |
+| ![Java-style Status Effects HUD vertical timer mode](assets/screenshots/14-effects-vertical-timer.jpg) | ![Java-style Status Effects HUD vertical progress bar mode](assets/screenshots/15-effects-vertical-bar.jpg) |
+
+| Horizontal · Timer Mode | Horizontal · Progress Bar Mode |
+| :---: | :---: |
+| ![Java-style Status Effects HUD horizontal timer mode](assets/screenshots/17-effects-horizontal-timer.jpg) | ![Java-style Status Effects HUD horizontal progress bar mode](assets/screenshots/16-effects-horizontal-bar.jpg) |
+
+### In-Game Settings
+
+| Equipment Layout Settings | Shulker & Ender Chest Preview Settings |
+| :---: | :---: |
+| ![Equipment layout settings](assets/screenshots/18-settings-armor.jpg) | ![Shulker & Ender Chest preview settings](assets/screenshots/19-settings-shulker.jpg) |
 
 ## Supported Versions
 
@@ -74,26 +99,18 @@ Hover over a shulker box in the main inventory, its bottom hotbar, or a containe
 - Minecraft 1.26.62.1
 - Minecraft 1.26.66.1
 - Minecraft 1.26.70.3
+- Minecraft 1.26.71.1
 - Android ARM64
 
-MoreInfo **1.0.12** supports all eight Minecraft versions above and includes armor HUD layout options, durability values & animated low-durability warnings, Java-style Status Effects HUD, color-matched shulker & ender chest previews, mouse-hover previews, and optional Debug logs.
+MoreInfo **1.0.13** supports all nine Minecraft versions above and includes 4 responsive armor HUD presets + 5-slot Custom HUD Editor, durability bars/values/animated warnings, Java-style Status Effects HUD, full/compact/merged shulker & ender chest previews, keyboard modifier triggers, mouse-hover previews, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 
 ## Installation
 
-1. Install from **Resource Hub → LeviMC** in LeviLauncher, or download the latest `.levipack` / `.mcmod` from [Releases](https://github.com/188zhuyaqi/MoreInfo/releases).
+1. Install directly from **Resource Hub → LeviMC** in LeviLauncher (search **MoreInfo**), or download the latest `.levipack` / `.mcmod` from [Releases](https://github.com/188zhuyaqi/MoreInfo/releases).
 2. Import the package with LeviLauncher and enable MoreInfo for the target instance.
 3. Fully close and restart the game.
 4. After entering a world, open **MoreInfo** from the mod menu to customize the display and interface language.
 
 If the launcher reports an incompatible version, confirm that your full Minecraft version appears in the supported versions above. Remove any older MoreInfo installation before installing the current release again.
-
-## Notes
-
-- Open **MoreInfo → Debug** in LL's mod menu to enable logging and view its actual location. Logging is off by default. Enabling it records player name, XUID, device details, and mod diagnostics locally; disable it after reproducing an issue and share the log if needed. Logs are never uploaded automatically.
-- The temperature reading is the device's **battery temperature**, not its CPU or GPU temperature.
-- System status data may be briefly delayed or unavailable on some devices.
-- When reporting a problem through [Issues](https://github.com/188zhuyaqi/MoreInfo/issues), include the full versions of Minecraft, LeviLauncher, and MoreInfo, along with a screenshot or relevant logs.
-
-Author: **zhuyaqi**
