@@ -1,5 +1,12 @@
 # 更新记录 / Changelog
 
+## 1.0.12
+
+- 修复通过 LeviLauncher 新版商店（Resource Hub → LeviMC）安装 `.mcmod` 时因 `manifest.json` 的 `name` 字段含空格导致 `ERR_PACKAGE_INSTALL_FAILED` 失败的问题，并将 `name` 规范为 `MoreInfo`。
+- 更新安装包内 `manifest.json` 的中英文功能简介，并移除 `lip.toml` 中会导致商店按版本筛选受限的 `deps` 声明。
+- Fixes `ERR_PACKAGE_INSTALL_FAILED` when installing `.mcmod` from LeviLauncher's Resource Hub (LeviMC) by normalizing `manifest.json`'s `name` field to `MoreInfo` (matching `[A-Za-z0-9][A-Za-z0-9._-]*`).
+- Updates the in-package `manifest.json` description and removes the restrictive `deps` block in `lip.toml` so MoreInfo appears cleanly across supported versions in LeviMC.
+
 ## 1.0.11
 
 - 装备栏布局增强：新增“副手为空自动对齐快捷栏”、“反转盔甲排列顺序”、“隐藏空装备槽位”与“紧凑排列剩余装备”四项设置（默认关闭，可按需组合开关）。

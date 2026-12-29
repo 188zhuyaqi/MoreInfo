@@ -76,7 +76,7 @@ Hover over a shulker box in the main inventory, its bottom hotbar, or a containe
 - Minecraft 1.26.70.3
 - Android ARM64
 
-MoreInfo **1.0.11** supports all eight Minecraft versions above and includes armor HUD layout options, durability values & animated low-durability warnings, Java-style Status Effects HUD, color-matched shulker & ender chest previews, mouse-hover previews, and optional Debug logs.
+MoreInfo **1.0.12** supports all eight Minecraft versions above and includes armor HUD layout options, durability values & animated low-durability warnings, Java-style Status Effects HUD, color-matched shulker & ender chest previews, mouse-hover previews, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 

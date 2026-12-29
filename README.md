@@ -78,7 +78,7 @@ MoreInfo 是为 Android 版 LeviLauncher 制作的游戏内信息显示模组。
 - Minecraft 1.26.70.3
 - Android ARM64
 
-MoreInfo **1.0.11** 支持以上八个 Minecraft 版本，提供装备栏布局选项、耐久数值指示、低耐久动态警告、Java 风格药水效果 HUD、随盒色潜影盒与末影箱预览、鼠标悬停预览及可选 Debug 日志。
+MoreInfo **1.0.12** 支持以上八个 Minecraft 版本，提供装备栏布局选项、耐久数值指示、低耐久动态警告、Java 风格药水效果 HUD、随盒色潜影盒与末影箱预览、鼠标悬停预览及可选 Debug 日志。
 
 请为实际使用的 Minecraft 版本安装对应支持版本。未列出的版本不会强行加载，以避免崩溃。
 
