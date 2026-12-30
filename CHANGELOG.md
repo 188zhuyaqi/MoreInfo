@@ -1,5 +1,14 @@
 # 更新记录 / Changelog
 
+## 1.0.14
+
+- 键鼠修饰键触发（`Shift / Ctrl / Alt`）改为仅对键鼠悬停预览生效，触屏点击潜影盒/末影箱不再受修饰键限制。
+- 未按住修饰键悬停时以精简圆角摘要卡片（名称 + 已用格数与总数 + 按键提示）替代原版冗长物品列表；开启非空紧凑/合并模式时，空盒直接显示小巧的 `空 / EMPTY` 提示卡片。
+- 装备栏预设槽位间距扩展至 `-4 px ～ 12 px`（支持无槽框图标紧贴），横向顶部耐久数值（像素/普通字体）自动按槽距缩放防重叠。
+- Restricts the keyboard modifier trigger (`Shift / Ctrl / Alt`) to keyboard & mouse hover previews so touchscreen taps always open previews normally.
+- Replaces the long vanilla item list with a compact rounded summary tooltip (occupied slots, total items, and modifier hint) while the modifier key is not held, and displays a sleek `EMPTY` card for empty boxes in compact/merge modes.
+- Extends preset armor slot spacing to `-4 px` – `12 px` for tighter icon-only layouts and adaptively scales top durability labels to prevent overlap.
+
 ## 1.0.13
 
 - 新增 Minecraft 1.26.71.1 适配（装备栏/副手 HUD、长按详情、双击切副手、药水效果 HUD、潜影盒与末影箱预览均已通过真机测试）。

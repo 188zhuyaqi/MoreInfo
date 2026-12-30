@@ -102,7 +102,7 @@ Previews use the data actually received by the client. Contents that a server do
 - Minecraft 1.26.71.1
 - Android ARM64
 
-MoreInfo **1.0.13** supports all nine Minecraft versions above and includes 4 responsive armor HUD presets + 5-slot Custom HUD Editor, durability bars/values/animated warnings, Java-style Status Effects HUD, full/compact/merged shulker & ender chest previews, keyboard modifier triggers, mouse-hover previews, and optional Debug logs.
+MoreInfo **1.0.14** supports all nine Minecraft versions above and includes 4 responsive armor HUD presets (with `-4` to `12 px` spacing and adaptive durability labels) + 5-slot Custom HUD Editor, durability bars/values/animated warnings, Java-style Status Effects HUD, full/compact/merged/summary & `EMPTY` shulker & ender chest previews, hover-only keyboard modifier triggers (touch unaffected), mouse-hover previews, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 

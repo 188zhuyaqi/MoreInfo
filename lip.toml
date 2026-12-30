@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/188zhuyaqi/MoreInfo"
-version = "1.0.13"
+version = "1.0.14"
 
 [info]
 name = "MoreInfo"
