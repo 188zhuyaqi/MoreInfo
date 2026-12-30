@@ -8,7 +8,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
-MoreInfo is an in-game information display mod for LeviLauncher on Android. It provides 4 responsive equipment HUD presets plus a 5-slot independent custom HUD editor, accurate durability bars, pixel/normal durability values, animated low-durability warnings, a Java-style status effects HUD, FPS & battery temperature readouts, and color-matched shulker box & ender chest previews (with full 27-slot grid, non-empty compact mode, stack merging, empty-box hiding, and keyboard modifier triggers).
+MoreInfo is an in-game information display mod for LeviLauncher on Android. It provides 4 responsive equipment HUD presets plus a built-in **Minecraft OreUI Visual HUD Editor** (drag, per-slot/linked scale, flip, and magnetic snap), accurate durability bars, pixel/normal durability values, animated low-durability warnings, a Java-style status effects HUD, FPS & battery temperature readouts, and independently configurable color-matched shulker box & ender chest previews (with full 27-slot grid, non-empty compact mode, stack merging, `X/27` slot counts, empty-box hiding, and keyboard modifier triggers).
 
 ## Features
 
@@ -102,7 +102,7 @@ Previews use the data actually received by the client. Contents that a server do
 - Minecraft 1.26.71.1
 - Android ARM64
 
-MoreInfo **1.0.14** supports all nine Minecraft versions above and includes 4 responsive armor HUD presets (with `-4` to `12 px` spacing and adaptive durability labels) + 5-slot Custom HUD Editor, durability bars/values/animated warnings, Java-style Status Effects HUD, full/compact/merged/summary & `EMPTY` shulker & ender chest previews, hover-only keyboard modifier triggers (touch unaffected), mouse-hover previews, and optional Debug logs.
+MoreInfo **1.1.0** supports all nine Minecraft versions above and includes 4 responsive armor HUD presets (with `-4` to `12 px` spacing and adaptive durability labels), a built-in Minecraft OreUI Visual HUD Editor (drag, per-slot/linked scale, flip, magnetic snap), durability bars/values/animated warnings, Java-style Status Effects HUD (hides vanilla top-right icons by default), independently configurable shulker & ender chest previews (full/compact/merged/summary with yellow `EMPTY` label & `X/27 slots` counts), hover-only keyboard modifier triggers (touch unaffected), mouse-hover previews, and optional Debug logs.
 
 Install the release that supports your exact Minecraft version. Unlisted versions are rejected instead of being force-loaded, which helps prevent crashes.
 

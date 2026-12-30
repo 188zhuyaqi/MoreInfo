@@ -1,5 +1,18 @@
 # 更新记录 / Changelog
 
+## 1.1.0
+
+- 新增内置 **Minecraft 风格可视化 HUD 编辑器**：无需依赖第三方 HUD 编辑器，直接在游戏画面上拖拽定位与缩放头盔、胸甲、护腿、靴子、副手与药水效果 HUD；支持磁吸对齐线、独立/联动缩放勾选、单槽方向反转（上下/左右翻转耐久数值与警告徽标）、一键整齐对齐、显示开关、原版盔甲/副手轮廓图标与实时一致的药水卡片预览，并跟随中英文设置实时切换。
+- 拆分并独立 **末影箱预览** 设置页（替换原“自定义位置”标签页）：末影箱拥有完全独立的开关、场景、缩放、偏移、紧凑/合并模式与键鼠修饰键配置，同时修复了键鼠悬停在末影箱上无法触发预览的问题。
+- 优化潜影盒/末影箱精简预览体验：空盒/空箱的 `空 / EMPTY` 提示改为醒目的明黄色；紧凑/合并模式底部新增已用槽位显示（如 `已用 12/27 格` / `12/27 slots`）。
+- 修复快捷栏切换至潜影盒或末影箱时原版物品名称提示会短暂闪烁一帧的问题。
+- 「隐藏原版右上角效果图标」默认改为开启。
+- Adds a built-in **Minecraft OreUI Visual HUD Editor**: drag, resize, align, toggle, and flip Helmet, Chestplate, Leggings, Boots, Offhand, and Status Effects HUD directly over the game screen with magnetic snap guides, per-slot & linked scale checkboxes, per-slot Top/Bottom or Left/Right flip, bundled vanilla empty-slot icons, live-identical Status Effects preview, and instant Chinese/English switching.
+- Splits **Ender Chest Preview** into its own independent settings tab (replacing the legacy Custom Positions tab) with full per-container controls and fixes keyboard & mouse hover previews for Ender Chests.
+- Polishes compact/merged container previews: highlights the `EMPTY` label in bright yellow and adds occupied slot counts (`X/27 slots`) to the footer summary.
+- Fixes a brief one-frame flash of the vanilla hotbar item tooltip when switching to a shulker box or ender chest.
+- Enables "Hide vanilla top-right effect icons" by default for fresh installations.
+
 ## 1.0.14
 
 - 键鼠修饰键触发（`Shift / Ctrl / Alt`）改为仅对键鼠悬停预览生效，触屏点击潜影盒/末影箱不再受修饰键限制。
