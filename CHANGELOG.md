@@ -1,5 +1,34 @@
 # 更新记录 / Changelog
 
+## 1.1.1
+
+- 可视化 HUD 编辑器增强与修复：
+  - 新增原版快捷栏磁吸对齐（支持吸附快捷栏上下边缘、垂直中线与左右边缘，触控阈值优化为 `14px`）。
+  - 支持每个装备/副手槽独立切换横向或纵向排布（`slotVerticalMask`，配合底部 5 槽联动勾选框使用，旧配置自动迁移）。
+  - 修复自定义模式下调大单槽缩放（如 150%）时原版槽框被压扁且耐久条掉出框外的问题。
+- 装备栏视觉与预设优化：
+  - 原版装备槽框不透明度提升至 100%（移除 `.65` 半透明系数），图标与边框更清晰扎实。
+  - 新增第 5 套内置预设 **快捷栏右侧（副手在左）**，启用时自动将 FPS 与电池温度移至屏幕左下角避免重叠。
+  - 优化 **快捷栏两侧纵向** 与 **屏幕右侧纵向** 预设间距：副手统一紧贴快捷栏左侧并在上方显示耐久与警告，两侧纵向盔甲贴近快捷栏边缘向内显示耐久。
+- 潜影盒与末影箱预览修复与增强：
+  - 潜影盒与末影箱各自新增 **悬停预览弹出方位** 选项（自动 / 光标左上 / 右上 / 左下 / 右下），直接锚定鼠标光标并彻底修复槽位 7 之后摘要卡片左跳的问题。
+  - 修复精简/合并卡片底部三段摘要文字（格数 · 类数 · 总数）超出卡片右边界被裁切的问题（动态撑宽卡片 + 自适应底栏字号）。
+  - 新增末影箱首次未同步引导提示卡（多人服尚未打开过末影箱时提示“请先打开一次末影箱以同步预览”）。
+  - 修复潜影盒/末影箱/副手内的 **时钟、指南针、磁石指针、追溯指针** 显示彩色竖条的问题，改为直接加载原版/材质包对应的独立动态帧条图集（`watch_atlas` / `compass_atlas` / `lodestonecompass_atlas` / `recovery_compass_atlas`）。
+- Visual HUD Editor improvements & fix:
+  - Adds magnetic snapping to the vanilla hotbar (top/bottom edges, vertical center, and left/right edges) with a smoother `14px` touch snap threshold.
+  - Adds per-slot independent Horizontal/Vertical orientation (`slotVerticalMask`, linked with the 5 slot checkboxes, with automatic migration for existing configs).
+  - Fixes squashed vanilla slot frames and misaligned durability bars when scaling individual slots up to 150% in Custom mode.
+- Equipment HUD opacity & preset improvements:
+  - Renders vanilla equipment slot frames at 100% opacity (removing the previous 0.65 alpha) for a solid, crisp look.
+  - Adds a 5th built-in preset **Hotbar Right (Offhand Left)** and automatically shifts FPS & battery temperature to the bottom-left corner so they never overlap.
+  - Tightens **Split Sides (Vertical)** and **Right Edge (Vertical)** presets: keeps Offhand close to the hotbar's left edge with top durability/warning indicators, and brings Split Sides armor closer to the hotbar edges with inward-facing labels.
+- Shulker & Ender Chest preview fixes & enhancements:
+  - Adds per-container **Hover preview anchor** options (Auto / Top-left / Top-right / Bottom-left / Bottom-right of cursor) anchored directly to the cursor, fixing the slot-7+ preview jumping issue.
+  - Fixes compact/merged footer text overflow by dynamically expanding minimum card width and auto-fitting footer font scale.
+  - Shows a clear first-use hint card on unsynced Ender Chests ("Open an Ender Chest once to preview").
+  - Fixes rainbow-stripe rendering on **Clock, Compass, Lodestone Compass, and Recovery Compass** inside shulker/ender previews and offhand by binding their native flipbook atlas textures (fully compatible with resource packs).
+
 ## 1.1.0
 
 - 新增内置 **Minecraft 风格可视化 HUD 编辑器**：无需依赖第三方 HUD 编辑器，直接在游戏画面上拖拽定位与缩放头盔、胸甲、护腿、靴子、副手与药水效果 HUD；支持磁吸对齐线、独立/联动缩放勾选、单槽方向反转（上下/左右翻转耐久数值与警告徽标）、一键整齐对齐、显示开关、原版盔甲/副手轮廓图标与实时一致的药水卡片预览，并跟随中英文设置实时切换。
